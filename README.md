@@ -235,4 +235,4 @@ Consumer Savings = SUMX ( 'fk_clean', 'fk_clean'[retail_price] - 'fk_clean'[disc
 
 **Tech stack:** Python (pandas) · SQL Server · Power BI · Excel
 
-*Questions or feedback: akshara.sharma [add your email/GitHub]*
+feedback: Akshara.sharma [sharmaakshara4262@gmail.com]*
